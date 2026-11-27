@@ -1,0 +1,25 @@
+{
+  "name": "pi-coc-kp-host",
+  "version": "0.1.0",
+  "description": "Chinese Call of Cthulhu Keeper skill pack with dice, checks and scene-music scripts for Pi.",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/system-prompt.ts"
+    ],
+    "skills": [
+      "./skills/coc-prepare",
+      "./skills/coc-investigator",
+      "./skills/coc-start",
+      "./skills/coc-game-system",
+      "./skills/coc-melee-rules",
+      "./skills/coc-firearm-rules",
+      "./skills/coc-chase-rules",
+      "./skills/coc-sanity-rules",
+      "./skills/coc-magic-rules"
+    ],
+    "changelogPath": ""
+  }
+}
